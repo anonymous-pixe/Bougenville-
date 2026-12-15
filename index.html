@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b22">
+  <meta name="description" content="Ensiklopedia digital Bunga Kertas (Bougainvillea spp.), tanaman penghijauan yang dikelola X TJKT 4 di depan Ruang 27.">
+  <title>Bougainvillea Garden | Ensiklopedia Bunga Kertas</title>
+  <style>
+    :root {
+      --forest:#102b22; --forest-2:#17392d; --forest-3:#214536;
+      --sage:#a9bba5; --sage-light:#dce6d8; --cream:#f5f2e9;
+      --paper:#fffdf7; --ink:#1b3027; --muted:#65776c;
+      --pink:#e9a1b8; --magenta:#c84b83; --lilac:#c8b5df;
+      --line:rgba(16,43,34,.13); --shadow:0 24px 70px rgba(7,28,20,.13);
+      --serif:Georgia,"Times New Roman",serif;
+      --sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.7}
+    body.no-scroll{overflow:hidden}
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%}
+    button{font:inherit}
+    .wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.17em;font-size:.69rem;font-weight:800;color:var(--magenta)}
+    .eyebrow:before{content:"";width:27px;height:1px;background:currentColor}
+    .section{padding:105px 0}
+    .section-head{max-width:690px;margin-bottom:44px}
+    .section-head h2{font:clamp(2.25rem,5vw,4rem)/1.08 var(--serif);letter-spacing:-.045em;margin:15px 0;color:var(--forest)}
+    .section-head p{color:var(--muted);max-width:620px;margin:0}
+    .dark-section{background:var(--forest);color:var(--cream)}
+    .dark-section .section-head h2{color:var(--cream)}
+    .dark-section .section-head p{color:#c1d0c3}
+    .site-header{position:fixed;z-index:50;inset:0 0 auto;background:rgba(16,43,34,.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.1);color:#fff}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.1em;font-size:.83rem;white-space:nowrap}
+    .brand-mark{width:34px;height:34px;border:1px solid rgba(220,230,216,.65);border-radius:50%;display:grid;place-items:center;color:var(--pink);font:italic 1.2rem var(--serif)}
+    .nav-links{display:flex;align-items:center;gap:22px;font-size:.76rem;color:#d5e0d6}
+    .nav-links a{transition:color .2s;position:relative}
+    .nav-links a:hover,.nav-links a.active{color:#f3b6c9}
+    .nav-links a.active:after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:2px;background:var(--pink)}
+    .nav-cta{padding:10px 16px;border:1px solid rgba(255,255,255,.35);border-radius:99px;font-size:.74rem;font-weight:700}
+    .menu-toggle{display:none;background:none;border:1px solid #ffffff55;color:#fff;border-radius:50%;width:42px;height:42px;font-size:1.2rem}
+    .hero{background:var(--forest);color:var(--cream);min-height:760px;padding:142px 0 78px;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;width:560px;height:560px;border:1px solid #a9bba51e;border-radius:50%;right:-190px;top:30px;box-shadow:0 0 0 65px #a9bba50a,0 0 0 130px #a9bba507}
+    .hero-grid{display:grid;grid-template-columns:1fr 1.03fr;align-items:center;gap:65px;position:relative;z-index:1}
+    .hero-copy{padding:25px 0}
+    .hero .eyebrow{color:var(--sage)}
+    .hero h1{font:clamp(3.3rem,7.1vw,6.4rem)/.98 var(--serif);letter-spacing:-.065em;margin:22px 0 25px;max-width:650px}
+    .hero h1 em{color:var(--pink);font-weight:400}
+    .hero-copy>p{max-width:510px;color:#c6d4c8;font-size:1rem;line-height:1.9}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 21px;border-radius:99px;font-size:.82rem;font-weight:750;border:1px solid transparent;transition:transform .25s,background .25s,border-color .25s}
+    .btn:hover{transform:translateY(-3px)}
+    .btn-primary{background:var(--pink);color:var(--forest)}
+    .btn-primary:hover{background:#f3bfd0}
+    .btn-outline{border-color:#ffffff65;color:#fff}
+    .btn-outline:hover{border-color:var(--pink);color:var(--pink)}
+    .hero-note{display:flex;align-items:center;gap:13px;margin-top:50px;color:#b5c6b8;font-size:.74rem}
+    .hero-note span{display:block;width:34px;height:1px;background:var(--sage)}
+    .hero-visual{position:relative}
+    .hero-photo{height:560px;width:100%;object-fit:cover;border-radius:190px 190px 18px 18px;box-shadow:0 35px 90px #0005}
+    .photo-label{position:absolute;bottom:24px;left:-28px;background:var(--paper);color:var(--forest);padding:17px 21px;border-radius:12px;box-shadow:var(--shadow);max-width:220px}
+    .photo-label small{display:block;color:var(--muted);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase}
+    .photo-label strong{font:1.25rem var(--serif)}
+    .hero-index{position:absolute;right:-18px;top:35px;writing-mode:vertical-rl;color:#d9e5d955;letter-spacing:.2em;font-size:.65rem}
+    .identity-strip{background:var(--sage-light);padding:26px 0}
+    .identity-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .identity-item{padding:7px 20px;border-left:1px solid #a9bba5}
+    .identity-item:first-child{border-left:0;padding-left:0}
+    .identity-item small{display:block;color:#667a6b;font-size:.65rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800}
+    .identity-item strong{font:1.15rem var(--serif);color:var(--forest)}
+    .intro-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:start}
+    .intro-aside{position:sticky;top:115px}
+    .intro-aside h2{font:clamp(2.6rem,5vw,4.4rem)/1.06 var(--serif);letter-spacing:-.05em;color:var(--forest);margin:18px 0}
+    .intro-aside p{color:var(--muted)}
+    .text-link{display:inline-flex;gap:10px;align-items:center;color:var(--magenta);font-weight:800;font-size:.82rem;margin-top:15px}
+    .profile-list{border-top:1px solid var(--line)}
+    .profile-row{display:grid;grid-template-columns:150px 1fr;gap:25px;padding:19px 0;border-bottom:1px solid var(--line)}
+    .profile-row span{font-size:.76rem;color:var(--muted);font-weight:700}
+    .profile-row p{margin:0;font-size:.91rem}
+    .note-box{background:#e8eee4;border-left:3px solid var(--magenta);padding:18px 20px;border-radius:0 12px 12px 0;margin-top:28px;color:#46594c;font-size:.85rem}
+    .morph-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .morph-card{background:#1b3b2e;border:1px solid #ffffff14;border-radius:18px;padding:28px;min-height:220px;transition:transform .25s,border-color .25s}
+    .morph-card:hover{transform:translateY(-5px);border-color:#e9a1b866}
+    .morph-card .num{font:1rem var(--serif);color:var(--pink)}
+    .morph-card h3{font:1.55rem var(--serif);margin:14px 0 8px;color:#fff}
+    .morph-card p{color:#c4d1c6;font-size:.86rem;margin:0}
+    .morph-card.wide{grid-column:span 2;display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:center}
+    .botany-callout{border:1px solid #ffffff35;padding:19px;border-radius:12px;background:#ffffff09}
+    .botany-callout strong{display:block;color:var(--pink);font:1.2rem var(--serif);margin-bottom:5px}
+    .botany-callout p{font-size:.8rem;margin:0;color:#d2ded3}
+    .origin-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+    .origin-image{height:490px;border-radius:16px;object-fit:cover;width:100%}
+    .origin-copy h2{font:clamp(2.3rem,4vw,3.7rem)/1.08 var(--serif);letter-spacing:-.04em;margin:15px 0 20px;color:var(--forest)}
+    .origin-copy p{color:var(--muted)}
+    .fact-pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}
+    .fact-pills span{border:1px solid var(--line);padding:8px 13px;border-radius:99px;font-size:.72rem;color:#53665a}
+    .benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .benefit{background:#fdfbf4;border:1px solid var(--line);border-radius:15px;padding:27px;min-height:220px}
+    .benefit .symbol{font:2rem var(--serif);color:var(--magenta)}
+    .benefit h3{font:1.35rem var(--serif);color:var(--forest);margin:18px 0 8px}
+    .benefit p{font-size:.84rem;color:var(--muted);margin:0}
+    .care-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:75px}
+    .care-intro{position:sticky;top:120px;align-self:start}
+    .care-intro h2{font:clamp(2.4rem,4.5vw,4rem)/1.05 var(--serif);margin:15px 0;color:var(--cream);letter-spacing:-.05em}
+    .care-intro p{color:#c1d0c3}
+    .care-list{border-top:1px solid #ffffff2b}
+    .care-item{display:grid;grid-template-columns:45px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid #ffffff2b}
+    .care-item .n{font:1.1rem var(--serif);color:var(--pink)}
+    .care-item h3{font:1.2rem var(--serif);margin:0 0 5px;color:#fff}
+    .care-item p{font-size:.83rem;color:#c2d0c5;margin:0}
+    .care-tip{margin-top:25px;padding:18px 20px;border-radius:12px;background:#ffffff0d;color:#d4dfd5;font-size:.8rem}
+    .trouble-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .trouble{background:#fffdf7;border:1px solid var(--line);border-radius:13px;padding:20px}
+    .trouble h3{font:1.15rem var(--serif);margin:0 0 7px;color:var(--forest)}
+    .trouble p{font-size:.8rem;color:var(--muted);margin:0}
+    .trouble b{color:#9b4168}
+    .facts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .fact-card{padding:25px;border-radius:15px;background:#1b3b2e;border:1px solid #ffffff16}
+    .fact-card h3{font:1.35rem var(--serif);color:var(--pink);margin:0 0 10px}
+    .fact-card p{color:#c8d5ca;font-size:.84rem;margin:0}
+    .planting{background:#e8eee4}
+    .planting-card{background:var(--forest);color:#fff;border-radius:22px;padding:clamp(28px,5vw,58px);display:grid;grid-template-columns:1fr .8fr;gap:45px;align-items:center;position:relative;overflow:hidden}
+    .planting-card:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff20;border-radius:50%;right:-90px;bottom:-190px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}
+    .planting-card h2{font:clamp(2.4rem,5vw,4.2rem)/1 var(--serif);letter-spacing:-.05em;margin:15px 0;color:#fff}
+    .planting-card p{color:#c8d5ca;max-width:570px}
+    .planting-details{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative;z-index:1}
+    .planting-detail{padding:17px;border:1px solid #ffffff35;border-radius:12px;background:#ffffff08}
+    .planting-detail small{display:block;color:#b8c9ba;text-transform:uppercase;letter-spacing:.12em;font-size:.62rem;font-weight:800}
+    .planting-detail strong{font:1.15rem var(--serif);display:block;margin-top:5px}
+    .gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-auto-rows:220px;gap:14px}
+    .gallery-item{position:relative;overflow:hidden;border-radius:13px;background:#d9e1d5;cursor:zoom-in;border:0;padding:0;text-align:left}
+    .gallery-item:first-child{grid-row:span 2}
+    .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
+    .gallery-item:hover img{transform:scale(1.06)}
+    .gallery-caption{position:absolute;inset:auto 0 0;padding:35px 17px 15px;color:#fff;background:linear-gradient(transparent,#102b22c9);font-size:.78rem;font-weight:750}
+    .gallery-note{color:var(--muted);font-size:.74rem;margin-top:17px}
+    .footer{background:#0b2119;color:#dce6d8;padding:58px 0 25px}
+    .footer-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:50px;padding-bottom:38px}
+    .footer h3{font:1.45rem var(--serif);color:#fff;margin:0 0 13px}
+    .footer p,.footer a{font-size:.8rem;color:#b7c8ba}
+    .footer-links{display:grid;gap:8px}
+    .footer-bottom{border-top:1px solid #ffffff24;padding-top:20px;display:flex;justify-content:space-between;gap:20px;color:#8fa495;font-size:.7rem}
+    .back-top{position:fixed;right:22px;bottom:22px;z-index:30;width:46px;height:46px;border-radius:50%;border:0;background:var(--pink);color:var(--forest);font-size:1.2rem;box-shadow:0 8px 25px #0002;opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s}
+    .back-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+    .lightbox{position:fixed;inset:0;background:#06150feF;z-index:100;display:none;align-items:center;justify-content:center;padding:25px}
+    .lightbox.open{display:flex}
+    .lightbox img{max-height:82vh;max-width:min(100%,1050px);object-fit:contain;border-radius:10px;box-shadow:0 20px 70px #0008}
+    .lightbox-close{position:absolute;top:22px;right:24px;border:1px solid #ffffff70;background:#ffffff12;color:#fff;width:45px;height:45px;border-radius:50%;font-size:1.4rem}
+    .lightbox-caption{position:absolute;bottom:18px;color:#fff;font-size:.8rem;text-align:center;max-width:90%}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+    @media(max-width:980px){
+      .nav-links{gap:13px}.nav-links a{font-size:.69rem}.nav-cta{display:none}
+      .hero-grid{gap:35px}.hero-photo{height:490px}
+      .intro-grid,.care-layout{gap:45px}.origin-grid{gap:40px}
+    }
+    @media(max-width:760px){
+      .wrap{width:min(100% - 34px,560px)}.section{padding:76px 0}
+      .nav{height:68px}.menu-toggle{display:block}
+      .nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--forest-2);padding:20px 25px 25px;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid #ffffff20}
+      .nav-links.open{display:flex}.nav-links a{font-size:.86rem;padding:11px 0;border-bottom:1px solid #ffffff18}.nav-links a.active:after{display:none}
+      .hero{padding:112px 0 55px;min-height:auto}
+      .hero-grid{grid-template-columns:1fr;gap:35px}.hero-copy{padding:0}.hero h1{font-size:clamp(3.15rem,14vw,5rem)}
+      .hero-copy>p{font-size:.92rem}.hero-note{margin-top:30px}
+      .hero-photo{height:420px;border-radius:150px 150px 15px 15px}.photo-label{left:8px;bottom:15px}.hero-index{right:5px}
+      .identity-grid{grid-template-columns:1fr 1fr;gap:15px}.identity-item{padding:5px 12px}.identity-item:first-child{padding-left:12px;border-left:1px solid #a9bba5}
+      .identity-item strong{font-size:1rem}
+      .intro-grid,.origin-grid,.care-layout{grid-template-columns:1fr;gap:35px}.intro-aside,.care-intro{position:static}
+      .profile-row{grid-template-columns:112px 1fr;gap:15px}
+      .morph-grid{grid-template-columns:1fr}.morph-card.wide{grid-column:auto;display:block}
+      .benefit-grid,.facts-grid{grid-template-columns:1fr 1fr}.origin-image{height:340px}
+      .planting-card{grid-template-columns:1fr;gap:25px}.planting-details{grid-template-columns:1fr 1fr}
+      .gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:175px}.gallery-item:first-child{grid-row:span 2}
+      .footer-grid{grid-template-columns:1fr 1fr;gap:30px}.footer-grid>div:first-child{grid-column:span 2}
+    }
+    @media(max-width:460px){
+      .hero-photo{height:350px}.hero-actions .btn{width:100%}
+      .identity-item small{font-size:.58rem}.identity-item strong{font-size:.9rem}
+      .benefit-grid,.facts-grid,.trouble-grid{grid-template-columns:1fr}
+      .gallery-grid{grid-auto-rows:145px;gap:9px}.gallery-item:first-child{grid-row:span 2}
+      .planting-details{grid-template-columns:1fr 1fr}.planting-detail{padding:13px}.planting-detail strong{font-size:1rem}
+      .footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}
+      .footer-bottom{flex-direction:column}
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#beranda" aria-label="Bougainvillea Garden, beranda">
+        <span class="brand-mark">B</span><span>BOUGAINVILLEA<br>GARDEN</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#karakteristik">Karakteristik</a>
+        <a href="#manfaat">Manfaat</a>
+        <a href="#perawatan">Perawatan</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#identitas">Identitas</a>
+      </nav>
+      <a class="nav-cta" href="#identitas">Kenali tanaman ↗</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Ensiklopedia tanaman · Bougainvillea spp.</span>
+          <h1>Kenali keindahan <em>Bunga Kertas.</em></h1>
+          <p>Rona yang memikat, braktea setipis kertas, dan karakter tumbuh yang tangguh. Kenali lebih dekat tanaman hias tropis yang menghiasi lingkungan kita.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#tentang">Mulai mengenal <span>↗</span></a>
+            <a class="btn btn-outline" href="#galeri">Lihat galeri <span>＋</span></a>
+          </div>
+          <div class="hero-note"><span></span> Ditumbuhkan dan dirawat bersama di lingkungan sekolah.</div>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pink%20Bougainvillea%20flowers%20in%20bloom.jpg?width=1200" alt="Rumpun bunga kertas dengan braktea merah muda dan magenta" fetchpriority="high">
+          <div class="photo-label"><small>Keindahan tropis</small><strong>Warna yang bercerita.</strong></div>
+          <div class="hero-index">BOTANICAL NOTES · 01 / 08</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="identity-strip" aria-label="Ringkasan identitas penanaman">
+      <div class="wrap identity-grid">
+        <div class="identity-item"><small>Nama tanaman</small><strong>Bunga Kertas</strong></div>
+        <div class="identity-item"><small>Nama ilmiah</small><strong><i>Bougainvillea</i> spp.</strong></div>
+        <div class="identity-item"><small>Lokasi penanaman</small><strong>Depan Ruang 27</strong></div>
+        <div class="identity-item"><small>Pengelolaan</small><strong>X TJKT 4</strong></div>
+      </div>
+    </section>
+
+    <section class="section" id="tentang">
+      <div class="wrap intro-grid">
+        <div class="intro-aside reveal">
+          <span class="eyebrow">01 · Profil tanaman</span>
+          <h2>Pesona yang tumbuh dari alam tropis.</h2>
+          <p>Bunga kertas adalah nama umum untuk tanaman dalam genus <i>Bougainvillea</i>, kelompok tumbuhan berkayu yang dikenal karena brakteanya yang berwarna cerah.</p>
+          <a class="text-link" href="#karakteristik">Jelajahi karakteristik <span>→</span></a>
+        </div>
+        <div class="reveal">
+          <div class="profile-list">
+            <div class="profile-row"><span>Nama umum</span><p>Bunga kertas, bugenvil, bougainvillea.</p></div>
+            <div class="profile-row"><span>Nama ilmiah</span><p><i>Bougainvillea</i> spp. (tingkat genus; spesies tanaman yang ditanam belum diidentifikasi secara khusus).</p></div>
+            <div class="profile-row"><span>Famili</span><p>Nyctaginaceae, dikenal sebagai famili bunga pukul empat.</p></div>
+            <div class="profile-row"><span>Asal</span><p>Amerika Selatan. Genus ini berasal dari kawasan tropis dan subtropis di benua tersebut.</p></div>
+            <div class="profile-row"><span>Habitat tumbuh</span><p>Lingkungan hangat dan terang; di alam, anggota genus ditemukan pada beragam habitat seperti hutan kering, semak, dan kawasan terbuka.</p></div>
+            <div class="profile-row"><span>Kelompok tanaman</span><p>Tanaman berkayu yang dapat tumbuh merambat, memanjat secara menyandar, atau dibentuk menjadi perdu.</p></div>
+            <div class="profile-row"><span>Pertumbuhan</span><p>Memiliki cabang yang dapat memanjang dan berduri; bentuknya dapat diarahkan dengan penyangga serta pemangkasan.</p></div>
+          </div>
+          <div class="note-box"><strong>Catatan taksonomi:</strong> penulisan <i>Bougainvillea</i> spp. digunakan karena tanaman di lokasi belum dipastikan spesies atau kultivarnya. Ini lebih tepat daripada menebak nama spesies hanya dari warna braktea.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="karakteristik">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 · Karakteristik & morfologi</span>
+          <h2>Yang terlihat seperti bunga, ternyata bukan seluruhnya bunga.</h2>
+          <p>Kenali bagian-bagian tanaman yang membuat Bunga Kertas mudah dikenali, dari batang berduri hingga bunga sejati yang mungil.</p>
+        </div>
+        <div class="morph-grid">
+          <article class="morph-card reveal"><span class="num">01 / HABITUS</span><h3>Bentuk tanaman</h3><p>Umumnya berupa semak atau pemanjat berkayu. Cabang dapat tumbuh memanjang dan menyebar, lalu diarahkan pada pagar, pergola, atau penyangga.</p></article>
+          <article class="morph-card reveal"><span class="num">02 / DAUN</span><h3>Daun sederhana</h3><p>Daunnya tunggal, bertangkai, tersusun berseling atau kadang tampak berdekatan. Bentuk helai umumnya bulat telur hingga elips dengan tepi rata.</p></article>
+          <article class="morph-card reveal"><span class="num">03 / BATANG</span><h3>Batang berkayu dan berduri</h3><p>Batang menjadi lebih keras seiring pertumbuhan. Duri dapat muncul pada ruas atau ketiak daun dan membantu cabang bertumpu saat merambat.</p></article>
+          <article class="morph-card reveal"><span class="num">04 / AKAR</span><h3>Sistem perakaran</h3><p>Memiliki akar yang menopang tanaman dan menyerap air serta unsur hara. Media yang berdrainase baik penting agar akar tidak terlalu lama tergenang.</p></article>
+          <article class="morph-card wide reveal">
+            <div><span class="num">05 / BAGIAN PALING IKONIK</span><h3>Braktea dan bunga sejati</h3><p>Bagian berwarna merah muda, magenta, ungu, merah, putih, atau oranye yang tampak seperti mahkota sebenarnya adalah braktea, yaitu daun pelindung yang termodifikasi.</p></div>
+            <div class="botany-callout"><strong>Bunga sejatinya berukuran kecil.</strong><p>Bunga sejati berada di bagian tengah kelompok braktea. Umumnya berbentuk tabung kecil berwarna pucat. Dalam satu kelompok, biasanya terdapat tiga bunga yang masing-masing disertai braktea.</p></div>
+          </article>
+          <article class="morph-card reveal"><span class="num">06 / PERTUMBUHAN</span><h3>Percabangan aktif</h3><p>Tunas baru tumbuh dari cabang dan dapat membentuk tajuk yang rapat. Pemangkasan terarah membantu menjaga bentuk serta merangsang tunas baru.</p></article>
+          <article class="morph-card reveal"><span class="num">07 / WARNA</span><h3>Variasi braktea</h3><p>Warna braktea beragam, antara lain merah muda, magenta, ungu, merah, putih, jingga, dan kuning pada berbagai jenis atau kultivar.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="asal">
+      <div class="wrap origin-grid">
+        <img class="origin-image reveal" src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Bougainvillea.jpg?width=1100" alt="Braktea bunga kertas berwarna merah muda dan ungu di antara daun hijau" loading="lazy">
+        <div class="origin-copy reveal">
+          <span class="eyebrow">03 · Asal & habitat</span>
+          <h2>Berasal dari Amerika Selatan, tumbuh di banyak wilayah hangat.</h2>
+          <p>Genus <i>Bougainvillea</i> berasal dari Amerika Selatan. Karena warna brakteanya menarik dan tanaman relatif mudah dibentuk, berbagai jenis dan kultivarnya kemudian dibudidayakan luas di wilayah tropis dan subtropis.</p>
+          <p>Bunga kertas menyukai tempat hangat dengan sinar matahari langsung yang cukup. Tanah atau media tanam sebaiknya memiliki drainase baik. Tanaman yang sudah mapan dapat lebih toleran terhadap periode kering dibandingkan kondisi akar yang terus basah.</p>
+          <div class="fact-pills"><span>Asal: Amerika Selatan</span><span>Perlu cahaya terang</span><span>Drainase baik</span><span>Tahan panas setelah mapan</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="manfaat" style="background:#e9eee5">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 · Manfaat tanaman</span>
+          <h2>Lebih dari sekadar warna di halaman.</h2>
+          <p>Dalam lingkungan sekolah maupun taman, Bunga Kertas dapat memberi nilai estetika sekaligus mendukung ruang hijau yang lebih hidup.</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit reveal"><span class="symbol">✳</span><h3>Tanaman hias</h3><p>Braktea berwarna cerah menjadikannya pilihan untuk memperindah halaman, taman, dan area luar ruangan.</p></article>
+          <article class="benefit reveal"><span class="symbol">⌁</span><h3>Pagar dan pembatas</h3><p>Cabangnya dapat diarahkan pada pagar atau penyangga untuk membentuk pembatas hijau. Duri perlu diperhatikan pada area yang sering dilewati.</p></article>
+          <article class="benefit reveal"><span class="symbol">❀</span><h3>Interaksi dengan penyerbuk</h3><p>Bunga sejati yang kecil dapat dikunjungi serangga penyerbuk. Kehadiran tanaman berbunga menambah sumber pakan dalam lingkungan taman.</p></article>
+          <article class="benefit reveal"><span class="symbol">⌂</span><h3>Mempercantik lingkungan</h3><p>Tanaman dapat memberi warna dan karakter pada sudut sekolah, halaman, maupun ruang terbuka.</p></article>
+          <article class="benefit reveal"><span class="symbol">♧</span><h3>Mendukung penghijauan</h3><p>Penanaman dan perawatan tanaman hias ikut menambah tutupan vegetasi di lingkungan yang sesuai.</p></article>
+          <article class="benefit reveal"><span class="symbol">◎</span><h3>Media pembelajaran</h3><p>Tanaman dapat diamati untuk mempelajari morfologi, kebutuhan tumbuh, pemeliharaan, dan tanggung jawab merawat lingkungan.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="perawatan">
+      <div class="wrap care-layout">
+        <div class="care-intro reveal">
+          <span class="eyebrow">05 · Panduan perawatan</span>
+          <h2>Rawat dengan konsisten, bukan berlebihan.</h2>
+          <p>Kunci perawatan Bunga Kertas adalah cahaya cukup, media yang tidak becek, dan pemangkasan yang terarah. Sesuaikan penyiraman dengan cuaca serta kondisi tanah.</p>
+          <div class="care-tip">Catatan: kebutuhan tanaman di pot dapat berbeda dari tanaman yang tumbuh langsung di tanah. Periksa kelembapan media sebelum menyiram, jangan hanya mengikuti jadwal tetap.</div>
+        </div>
+        <div class="care-list reveal">
+          <article class="care-item"><span class="n">01</span><div><h3>Sinar matahari</h3><p>Tempatkan di lokasi terbuka yang menerima sinar matahari langsung sekitar 6 jam atau lebih per hari bila memungkinkan. Cahaya yang cukup mendukung pertumbuhan dan pembentukan braktea.</p></div></article>
+          <article class="care-item"><span class="n">02</span><div><h3>Penyiraman</h3><p>Siram hingga air mencapai area akar, lalu biarkan lapisan atas media mengering sebelum penyiraman berikutnya. Kurangi frekuensi saat hujan atau ketika media masih lembap. Hindari genangan.</p></div></article>
+          <article class="care-item"><span class="n">03</span><div><h3>Tanah dan media tanam</h3><p>Gunakan tanah gembur dengan drainase baik. Untuk pot, campurkan tanah, kompos matang secukupnya, dan bahan berpori seperti pasir kasar atau sekam bakar agar air mudah mengalir.</p></div></article>
+          <article class="care-item"><span class="n">04</span><div><h3>Pemupukan</h3><p>Berikan pupuk seimbang sesuai petunjuk kemasan pada masa pertumbuhan aktif. Hindari pupuk nitrogen berlebihan karena dapat mendorong daun tumbuh subur tetapi pembungaan berkurang.</p></div></article>
+          <article class="care-item"><span class="n">05</span><div><h3>Suhu dan kelembapan</h3><p>Tumbuh baik di lingkungan hangat. Di wilayah tropis, perhatikan sirkulasi udara dan drainase terutama saat hujan berkepanjangan. Hindari kondisi akar yang terus basah.</p></div></article>
+          <article class="care-item"><span class="n">06</span><div><h3>Pemangkasan</h3><p>Pangkas cabang yang kering, rusak, atau tumbuh tidak terarah. Bentuk tajuk setelah masa berbunga atau saat diperlukan. Gunakan alat bersih dan sarung tangan, serta waspadai durinya.</p></div></article>
+          <article class="care-item"><span class="n">07</span><div><h3>Perbanyakan melalui stek</h3><p>Stek batang dari tanaman sehat dapat digunakan untuk perbanyakan. Pilih batang yang cukup matang, gunakan media steril berdrainase baik, jaga kelembapan tanpa membuat media jenuh, dan tunggu sampai akar terbentuk.</p></div></article>
+          <article class="care-item"><span class="n">08</span><div><h3>Menanam di pot</h3><p>Pilih pot berlubang drainase dan ukuran yang sesuai dengan akar. Isi media porous, letakkan di tempat terang, lalu siram setelah penanaman. Jangan membiarkan tatakan pot menampung air terlalu lama.</p></div></article>
+          <article class="care-item"><span class="n">09</span><div><h3>Menanam langsung di tanah</h3><p>Pilih lokasi cerah dengan tanah yang tidak mudah tergenang. Gemburkan area tanam, tanam pada kedalaman setara dengan kondisi awal akar, padatkan ringan, lalu siram secukupnya.</p></div></article>
+          <article class="care-item"><span class="n">10</span><div><h3>Mendukung pembungaan</h3><p>Pastikan tanaman mendapat cahaya memadai, drainase baik, dan pemangkasan yang tepat. Hindari penyiraman berlebihan serta pemupukan nitrogen tinggi. Jangan sengaja membuat tanaman kekurangan air secara ekstrem.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="masalah">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">06 · Masalah & solusi</span>
+          <h2>Kenali gejalanya sebelum menentukan tindakan.</h2>
+          <p>Satu gejala dapat memiliki beberapa penyebab. Periksa kondisi media, cahaya, batang, dan bagian bawah daun sebelum melakukan perawatan.</p>
+        </div>
+        <div class="trouble-grid">
+          <article class="trouble reveal"><h3>Daun menguning</h3><p><b>Kemungkinan penyebab:</b> media terlalu basah, drainase buruk, perubahan lingkungan, atau kekurangan unsur hara. <b>Solusi:</b> periksa kelembapan dan lubang drainase, sesuaikan penyiraman, lalu evaluasi pemupukan bila perlu.</p></article>
+          <article class="trouble reveal"><h3>Tanaman tidak berbunga</h3><p><b>Kemungkinan penyebab:</b> cahaya kurang, terlalu banyak nitrogen, pemangkasan tidak tepat, atau tanaman belum mapan. <b>Solusi:</b> tambah paparan cahaya secara bertahap, gunakan pupuk sesuai kebutuhan, dan beri waktu untuk pulih.</p></article>
+          <article class="trouble reveal"><h3>Daun layu</h3><p><b>Kemungkinan penyebab:</b> kekurangan air, akar terganggu, atau panas ekstrem. <b>Solusi:</b> cek media hingga area akar; siram bila kering. Jika media basah tetapi tanaman layu, periksa akar dan drainase.</p></article>
+          <article class="trouble reveal"><h3>Pertumbuhan lambat</h3><p><b>Kemungkinan penyebab:</b> cahaya kurang, akar terbatas, media padat, atau nutrisi tidak seimbang. <b>Solusi:</b> perbaiki kondisi cahaya dan media; pindahkan pot hanya bila akar memang terlalu penuh.</p></article>
+          <article class="trouble reveal"><h3>Akar membusuk</h3><p><b>Kemungkinan penyebab:</b> air menggenang terlalu lama dan kondisi media kurang berudara. <b>Solusi:</b> hentikan penyiraman sementara, perbaiki drainase, dan buang bagian akar yang rusak dengan alat bersih bila penanganan memungkinkan.</p></article>
+          <article class="trouble reveal"><h3>Kutu daun</h3><p><b>Gejala:</b> serangga kecil berkelompok pada tunas muda dan daun menggulung. <b>Solusi:</b> pangkas bagian yang terserang berat atau bilas dengan aliran air lembut; pantau ulang secara berkala.</p></article>
+          <article class="trouble reveal"><h3>Kutu putih</h3><p><b>Gejala:</b> gumpalan putih seperti kapas pada ruas dan bawah daun. <b>Solusi:</b> singkirkan bagian terserang, bersihkan secara hati-hati, dan tingkatkan sirkulasi udara. Ulangi pemeriksaan.</p></article>
+          <article class="trouble reveal"><h3>Jamur atau bercak daun</h3><p><b>Kemungkinan penyebab:</b> kelembapan tinggi, daun terlalu lama basah, dan sirkulasi udara buruk. <b>Solusi:</b> buang daun yang parah, siram media bukan dedaunan, dan beri jarak agar udara mengalir.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="fakta">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">07 · Fakta menarik</span>
+          <h2>Detail kecil dengan cerita yang besar.</h2>
+          <p>Di balik tampilannya yang mencolok, Bunga Kertas menyimpan sejumlah fakta botani yang menarik untuk diamati.</p>
+        </div>
+        <div class="facts-grid">
+          <article class="fact-card reveal"><h3>Nama dari seorang penjelajah</h3><p>Nama genus <i>Bougainvillea</i> diambil dari nama Louis Antoine de Bougainville, penjelajah asal Prancis pada abad ke-18.</p></article>
+          <article class="fact-card reveal"><h3>Warna bukan mahkota bunga</h3><p>Bagian tipis dan berwarna adalah braktea, yaitu daun pelindung yang mengelilingi bunga sejati.</p></article>
+          <article class="fact-card reveal"><h3>Kelompok bunga mungil</h3><p>Perbungaan umumnya memiliki tiga bunga kecil yang masing-masing disertai braktea mencolok.</p></article>
+          <article class="fact-card reveal"><h3>Beragam warna</h3><p>Braktea dapat dijumpai dalam warna pink, magenta, ungu, merah, putih, jingga, hingga kuning pada jenis atau kultivar yang berbeda.</p></article>
+          <article class="fact-card reveal"><h3>Bisa dibentuk</h3><p>Dengan penyangga dan pemangkasan, tanaman dapat diarahkan menjadi rambatan, pagar, perdu, atau tanaman dalam pot.</p></article>
+          <article class="fact-card reveal"><h3>Lebih suka akar tidak becek</h3><p>Walau menyukai cahaya dan kondisi hangat, Bougainvillea tidak cocok dibiarkan tumbuh pada media yang terus-menerus tergenang.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section planting" id="identitas">
+      <div class="wrap">
+        <div class="planting-card reveal">
+          <div>
+            <span class="eyebrow">Catatan lokasi · X TJKT 4</span>
+            <h2>Tanaman yang tumbuh, dirawat bersama.</h2>
+            <p>Bunga Kertas ini merupakan bagian dari kegiatan penanaman dan penghijauan lingkungan sekolah. Tanaman ditanam dan dikelola oleh siswa kelas X TJKT 4 sebagai bentuk kepedulian terhadap lingkungan sekolah.</p>
+          </div>
+          <div class="planting-details">
+            <div class="planting-detail"><small>Nama tanaman</small><strong>Bunga Kertas</strong></div>
+            <div class="planting-detail"><small>Nama ilmiah</small><strong><i>Bougainvillea</i> spp.</strong></div>
+            <div class="planting-detail"><small>Lokasi penanaman</small><strong>Di depan Ruang 27</strong></div>
+            <div class="planting-detail"><small>Pengelolaan</small><strong>X TJKT 4</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeri">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">08 · Galeri tanaman</span>
+          <h2>Warna dan bentuk dalam satu genus.</h2>
+          <p>Beberapa contoh tampilan Bougainvillea. Foto merupakan ilustrasi tanaman dari sumber terbuka, bukan dokumentasi spesimen yang berada di depan Ruang 27.</p>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item reveal" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Pink%20Bougainvillea%20flowers%20in%20bloom.jpg" data-caption="Rumpun Bougainvillea dengan braktea pink dan magenta. Foto: Ide8sion, Wikimedia Commons.">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pink%20Bougainvillea%20flowers%20in%20bloom.jpg?width=900" alt="Braktea Bougainvillea berwarna pink dan magenta" loading="lazy"><span class="gallery-caption">Pink & magenta · Rumpun berbunga</span>
+          </button>
+          <button class="gallery-item reveal" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Bougainvillea.jpg" data-caption="Bougainvillea dengan warna pink dan ungu. Foto: DheerWiki, Wikimedia Commons.">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Bougainvillea.jpg?width=700" alt="Bunga kertas berwarna pink dan ungu" loading="lazy"><span class="gallery-caption">Pink & ungu</span>
+          </button>
+          <button class="gallery-item reveal" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Bougainvillea%20flowers%20Pink%20White.jpg" data-caption="Bougainvillea dengan variasi warna pink dan putih. Foto: Wikimedia Commons.">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bougainvillea%20flowers%20Pink%20White.jpg?width=700" alt="Bougainvillea dengan braktea pink dan putih" loading="lazy"><span class="gallery-caption">Pink & putih</span>
+          </button>
+          <button class="gallery-item reveal" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Magenta%20Bougainvillea%20in%20Bloom.jpg" data-caption="Braktea magenta Bougainvillea dalam cahaya sore. Foto: Rryann0, Wikimedia Commons.">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Magenta%20Bougainvillea%20in%20Bloom.jpg?width=700" alt="Braktea magenta bunga kertas" loading="lazy"><span class="gallery-caption">Magenta · Detail braktea</span>
+          </button>
+          <button class="gallery-item reveal" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Pink%20Bougainvillea%20Flower.jpg" data-caption="Bunga kertas berwarna pink. Foto: Frinces Ezra G. Carullo, Wikimedia Commons.">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pink%20Bougainvillea%20Flower.jpg?width=700" alt="Bunga kertas pink dari jarak dekat" loading="lazy"><span class="gallery-caption">Pink · Tampak dekat</span>
+          </button>
+        </div>
+        <p class="gallery-note">Pilih foto untuk memperbesar. Foto galeri berasal dari Wikimedia Commons; periksa halaman sumber untuk detail lisensi dan atribusi sebelum penggunaan ulang di luar website ini.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="#beranda"><span class="brand-mark">B</span><span>BOUGAINVILLEA<br>GARDEN</span></a>
+          <p>Ensiklopedia digital Bunga Kertas sebagai media informasi tanaman dan edukasi penghijauan lingkungan sekolah.</p>
+          <p><strong>Pengelola:</strong> X TJKT 4<br><strong>Lokasi:</strong> Di depan Ruang 27</p>
+        </div>
+        <div><h3>Jelajahi</h3><div class="footer-links"><a href="#tentang">Profil tanaman</a><a href="#karakteristik">Karakteristik</a><a href="#perawatan">Panduan perawatan</a><a href="#galeri">Galeri tanaman</a></div></div>
+        <div><h3>Sumber referensi</h3><div class="footer-links">
+          <a href="https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331418-2/general-information" target="_blank" rel="noopener">Kew · Plants of the World Online ↗</a>
+          <a href="https://www.rhs.org.uk/plants/bougainvillea" target="_blank" rel="noopener">Royal Horticultural Society ↗</a>
+          <a href="https://plants.ces.ncsu.edu/plants/bougainvillea/" target="_blank" rel="noopener">NC State Extension ↗</a>
+          <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons · Foto ↗</a>
+        </div></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> BOUGAINVILLEA GARDEN · X TJKT 4</span><span>Identitas pembuat: <span contenteditable="true" spellcheck="false" aria-label="Edit identitas pembuat">[Isi nama pembuat]</span></span></div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Kembali ke atas">↑</button>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Tampilan foto galeri">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup foto">×</button>
+    <img id="lightboxImage" src="" alt="">
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    const navItems = [...document.querySelectorAll('.nav-links a')];
+
+    menuToggle.addEventListener('click', () => {
+      const opened = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(opened));
+      menuToggle.setAttribute('aria-label', opened ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+      menuToggle.textContent = opened ? '×' : '☰';
+    });
+
+    navItems.forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Buka menu navigasi');
+      menuToggle.textContent = '☰';
+    }));
+
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    const sections = [...document.querySelectorAll('main section[id]')];
+    const activeObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navItems.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-25% 0px -65% 0px' });
+    sections.forEach(section => activeObserver.observe(section));
+
+    const backTop = document.getElementById('backTop');
+    window.addEventListener('scroll', () => {
+      backTop.classList.toggle('show', window.scrollY > 550);
+    }, { passive: true });
+    backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const closeLightbox = () => {
+      lightbox.classList.remove('open');
+      document.body.classList.remove('no-scroll');
+      lightboxImage.src = '';
+    };
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const image = item.querySelector('img');
+        lightboxImage.src = item.dataset.full;
+        lightboxImage.alt = image.alt;
+        lightboxCaption.textContent = item.dataset.caption;
+        lightbox.classList.add('open');
+        document.body.classList.add('no-scroll');
+        document.getElementById('lightboxClose').focus();
+      });
+    });
+    document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', event => {
+      if (event.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
